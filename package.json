@@ -9,14 +9,36 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@mantine/core": "8.3.2",
-    "@mantine/hooks": "8.3.2",
+    "@mantine/carousel": "^8.3.2",
+    "@mantine/charts": "^8.3.2",
+    "@mantine/code-highlight": "^8.3.2",
+    "@mantine/core": "^8.3.2",
+    "@mantine/dates": "^8.3.2",
+    "@mantine/dropzone": "^8.3.2",
+    "@mantine/form": "^8.3.2",
+    "@mantine/hooks": "^8.3.2",
+    "@mantine/modals": "^8.3.2",
+    "@mantine/notifications": "^8.3.2",
+    "@mantine/nprogress": "^8.3.2",
+    "@mantine/spotlight": "^8.3.2",
+    "@mantine/tiptap": "^8.3.2",
+    "@tiptap/extension-link": "^3.5.2",
+    "@tiptap/pm": "^3.5.2",
+    "@tiptap/react": "^3.5.2",
+    "@tiptap/starter-kit": "^3.5.2",
+    "dayjs": "^1.11.18",
+    "embla-carousel": "^8.5.2",
+    "embla-carousel-react": "^8.5.2",
     "next": "15.5.3",
+    "prop-types": "^15.8.1",
     "react": "19.1.1",
-    "react-dom": "19.1.1"
+    "react-dom": "19.1.1",
+    "recharts": "^3.2.1",
+    "tabler-icons-react": "^1.56.0"
   },
   "devDependencies": {
     "@types/node": "24.3.3",
+    "@types/prop-types": "^15",
     "@types/react": "19.1.13",
     "@types/react-dom": "19.1.9",
     "eslint": "9.35.0",
@@ -26,5 +48,5 @@
     "postcss-simple-vars": "^7.0.1",
     "typescript": "5.9.2"
   },
-  "packageManager": "yarn@4.10.3"
+  "packageManager": "yarn@4.0.2"
 }
